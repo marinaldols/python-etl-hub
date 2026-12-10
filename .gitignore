@@ -1,0 +1,37 @@
+# Ambientes virtuais e backups locais
+.venv/
+.venv-backup-*/
+.venv-falhou-*/
+.backups/
+venv/
+env/
+
+# Configurações locais de IDE
+.vscode/
+
+# Dados processados, caches e saídas geradas
+backups/
+Python_df/
+*.parquet
+*.csv
+*.html
+
+# Cache e artefatos Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
